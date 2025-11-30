@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap_grile</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+        
+     <div class="container"> 
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark p-3">
+            <a class="navbar-brand" href="#">
+                <img src="assets/images/logo1.png" alt="Logo" height="40" class="d-inline-block align-text-top">   
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">A propos de nous</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>  
+        </nav>
+        <header class="my-4 text-center">
+            <div id="headerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+               <div class="carousel-inner">
+                     <div class="carousel-item active">
+                       <img src="assets/images/image1.jpg" alt="Image 1">
+                     </div>
+                     <div class="carousel-item">
+                       <img src="assets/images/image2.jpg" alt="Image 2">
+                     </div>
+                     <div class="carousel-item">
+                       <img src="assets/images/image3.jpg" alt="Image 3">
+                     </div>
+               </div>
+               
+               <div class="header-content">
+                    <h1>Bienvenue sur notre site</h1>
+                    <p>Découvrez nos services</p>
+                    <a href="#" class="btn btn-primary">En savoir plus</a>
+               </div>
+            </div>
+        </header>
+    </div>
+
+
+<section id="menu">
+    <div class="container">
+        <div class="row justify-content-center">
+
+               <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card">
+            <img src="assets/images/image4.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                <h5 class="card-title">Menu Marocaine</h5>
+                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi dicta reprehenderit debitis velit voluptatem aut commodi distinctio provident nisi, ipsam officia accusantium enim saepe. Asperiores magnam quibusdam adipisci minus minima?</p>
+                <p class="price">
+                  <del class="text-muted">300DH</del>
+                  <span class="text-danger fw-bold ms-2">250DH</span>
+                </p>
+                <a href="#" class="btn btn-primary">details</a>        
+                  </div>
+                </div>
+           </div>
+
+              <!-- Card 2 -->
+           <div class="col-12 col-md-6 col-lg-4 mb-4">
+               <div class="card">
+                <img src="assets/images/image6.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                <h5 class="card-title">Menu Amazigh</h5>
+                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi dicta reprehenderit debitis velit voluptatem aut commodi distinctio provident nisi, ipsam officia accusantium enim saepe. Asperiores magnam quibusdam adipisci minus minima?</p>
+                <p>
+                    <span class="text-normal fw-bold ms-2">200DH</span>
+                </p>
+                <a href="#" class="btn btn-primary">details</a>        
+                  </div>
+               </div>
+            </div> 
+                <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card">        
+            <img src="assets/images/image5.jpg" class="card-img-top" alt="...">
+                   <div class="card-body">
+                <h5 class="card-title">Menu Chamali</h5>
+                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi dicta reprehenderit debitis velit voluptatem aut commodi distinctio provident nisi, ipsam officia accusantium enim saepe. Asperiores magnam quibusdam adipisci minus minima?</p>
+                <p>
+                    <span class="text-normal fw-bold ms-2">250DH</span>
+                </p>
+                <a href="#" class="btn btn-primary">details</a> 
+                   </div>
+                </div>
+            </div>  
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="row align-items-center">
+            <!--apropos image-->
+            <div class="col-md-6 mb-4">
+                <img src="assets/images/image7.jpg" class="img-fluid rounded" alt="A propos de nous">
+            
+            </div>
+            <!--apropos text-->
+            <div class="col-md-6 mb-4">
+                <h2>A propos de nous</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <a href="#" class="btn btn-primary">En savoir plus</a>
+            </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="overlay"></div>
+    <div class="container">
+        <h2>Contactez-nous</h2>
+        <div class="form-wrapper">
+            <form>
+            <div class="mb-3">
+                <label for="nom" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="nom">
+            </div>
+            
+            <div class="mb-3 text-color-dark">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email">
+            </div>
+            
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="5"></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+        </form>
+        </div>
+        
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center py-3">
+        <p>&copy; 2024 bootstrap_grile. Tous droits réservés.</p>
+    </div>
+</footer>
+        
+
+        
+        
+     
+    
+
+   
+
+
+    <!--js-->
+    
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    
+</body>
+</html>
